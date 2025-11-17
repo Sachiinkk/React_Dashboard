@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "id": "bbc4",
+      "name": "hero",
+      "email": "hero@gmail.com"
+    }
+  ],
+  "products": [
+    {
+      "id": "bbe8",
+      "name": "hero",
+      "price": "13"
+    },
+    {
+      "id": "5ea9",
+      "name": "Hello ",
+      "price": "12"
+    }
+  ]
+}

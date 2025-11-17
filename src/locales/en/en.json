@@ -1,0 +1,12 @@
+{
+  "login": "Login",
+  "email": "Email",
+  "password": "Password",
+  "dashboard": "Dashboard",
+  "users": "Users",
+  "products": "Products",
+  "settings": "Settings",
+  "logout": "Logout",
+  "toggleTheme": "Toggle Theme",
+  "language": "Language"
+}
